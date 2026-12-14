@@ -2,79 +2,159 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ibz | Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ibz's developer portfolio">
+  <title>Ibz | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
- <canvas id="starfield"></canvas>
-    <nav>
+
+  <canvas id="starfield"></canvas>
+
+  <div class="site-content">
+
+    <nav class="navbar">
+      <a href="#home" class="logo">IBZ<span>.</span></a>
+
+      <div class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
+      </div>
     </nav>
 
-    <header class="hero">
-        <p class="intro">WELCOME TO MY PORTFOLIO</p>
+    <header id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
         <div class="profile-circle">I</div>
 
         <h1>Hi, I'm <span>Ibz.</span></h1>
+
         <h2>Aspiring Software Developer</h2>
 
-        <p>I'm learning to code, exploring technology
-        and building projects from scratch.</p>
+        <p class="hero-description">
+          I'm learning to build websites, software and explore
+          the world of technology, cybersecurity and artificial intelligence.
+        </p>
 
-        <div class="buttons">
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#about" class="btn secondary">About Me</a>
+        <div class="hero-buttons">
+          <a href="#projects" class="button primary">View My Work</a>
+          <a href="#contact" class="button secondary">Contact Me</a>
         </div>
 
-        <div id="clock">Loading time...</div>
+        <div class="clock-container">
+          <span>LOCAL TIME</span>
+          <p id="live-clock">Loading...</p>
+        </div>
+      </div>
     </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>I'm a beginner programmer interested in technology,
-        software, cybersecurity and AI.</p>
-    </section>
+    <main>
 
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>Currently learning Python, HTML and CSS.</p>
-        <p>Exploring JavaScript and web development.</p>
-    </section>
+      <section id="about" class="section">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
 
-    <section id="projects">
-        <h2>My Projects</h2>
+        <div class="glass-card">
+          <p>
+            I'm a beginner developer with a growing interest in
+            technology, programming and problem-solving.
+            I'm currently developing my skills in Python,
+            HTML, CSS and JavaScript.
+          </p>
+          <p>
+            My goal is to keep learning, build useful projects
+            and develop a future in the technology industry.
+          </p>
+        </div>
+      </section>
 
-        <div class="project">
+      <section id="skills" class="section">
+        <p class="eyebrow">WHAT I'M LEARNING</p>
+        <h2>My <span>Skills</span></h2>
+
+        <div class="card-grid">
+          <div class="glass-card">
+            <h3>Python</h3>
+            <p>Learning programming fundamentals and logic.</p>
+          </div>
+
+          <div class="glass-card">
+            <h3>HTML</h3>
+            <p>Building the structure of websites.</p>
+          </div>
+
+          <div class="glass-card">
+            <h3>CSS</h3>
+            <p>Designing and styling modern websites.</p>
+          </div>
+
+          <div class="glass-card">
+            <h3>JavaScript</h3>
+            <p>Exploring interactive web development.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <p class="eyebrow">WHAT I'VE BEEN BUILDING</p>
+        <h2>My <span>Projects</span></h2>
+
+        <div class="card-grid">
+          <div class="glass-card project-card">
+            <p class="project-number">01 / WEB DEVELOPMENT</p>
             <h3>Developer Portfolio</h3>
-            <p>My first personal website, built from scratch.</p>
-            <span>HTML · CSS · JavaScript</span>
-        </div>
+            <p>
+              My personal portfolio website, built using
+              HTML, CSS and JavaScript.
+            </p>
+            <span class="project-status">LIVE WEBSITE</span>
+          </div>
 
-        <div class="project">
+          <div class="glass-card project-card">
+            <p class="project-number">02 / PYTHON</p>
             <h3>Python Calculator</h3>
-            <p>Coming soon!</p>
-            <span>Python</span>
+            <p>
+              A calculator project to practise Python
+              programming and problem-solving.
+            </p>
+            <span class="project-status">COMING SOON</span>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Interested in my work? Find me on GitHub.</p>
-        <a class="btn" href="https://github.com/" target="_blank">
-            Visit GitHub
-        </a>
-    </section>
+      <section id="contact" class="section">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+
+        <div class="glass-card contact-card">
+          <p>
+            Interested in my work or want to connect?
+            You can find me on GitHub.
+          </p>
+          <a
+            href="https://github.com/ibz-max"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="button primary"
+          >
+            Visit My GitHub
+          </a>
+        </div>
+      </section>
+
+    </main>
 
     <footer>
-        <p>© 2026 Ibz | Developer Portfolio</p>
+      <p>© 2026 Ibz | Developer Portfolio</p>
+      <p>Built with HTML, CSS & JavaScript.</p>
     </footer>
 
-    <script src="script.js"></script>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
